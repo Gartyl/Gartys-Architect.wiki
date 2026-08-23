@@ -1,4 +1,3 @@
-🇪🇸 VERSIÓN EN CASTELLANO
 🚀 Instalación y Configuración Inicial
 
 ¡Bienvenido a Garty's Architect! Esta guía te llevará paso a paso para configurar tu entorno de trabajo.
