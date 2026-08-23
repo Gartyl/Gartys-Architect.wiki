@@ -7,6 +7,7 @@ Here you will find the complete documentation, guides, and tutorials to master t
 * [[2. The Super-Chat & Prompts | EN 2 The Super Chat and Prompts]]
 * [[3. Graphic Studio & PRO Tools | EN 3 Graphic Studio and PRO Tools]]
 * [[4. Admin Panel & Engine Management | EN 4 Admin Panel and Management]]
+* [[5. Troubleshooting | EN 5 Troubleshooting]]
 
 ---
 
@@ -15,3 +16,4 @@ Here you will find the complete documentation, guides, and tutorials to master t
 * [[2. El Súper-Chat y Prompts | ES 2 El Super Chat y Prompts]]
 * [[3. Estudio Gráfico y Herramientas PRO | ES 3 Estudio Grafico y Herramientas PRO]]
 * [[4. Panel Admin y Gestión de Motores | ES 4 Panel Admin y Gestion]]
+* [[5. Solución de Problemas | ES 5 Solucion de Problemas]]
