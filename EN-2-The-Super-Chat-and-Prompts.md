@@ -14,22 +14,23 @@ The chat is designed to ingest multiple data types and process them using your M
 
 The magic of the Super-Chat lies in its ability to jump from text to graphic generation instantly. To do this, there are two essential commands you must type at the beginning of your message:
 
-    🪄 The /img command (Assisted Generation)
+🪄 The /img command (Assisted Generation)
 
-        Usage: /img An astronaut drinking coffee on Mars
+    Usage: /img An astronaut drinking coffee on Mars
 
-        What it does: Intercepts your message and sends it to your AI. It takes your basic idea, amplifies it, adds technical lighting, camera, and texture details, structures it (separating the positive prompt from the negative one), and finally sends that professional prompt to the GPU.
+    What it does: Intercepts your message and sends it to your AI. It takes your basic idea, amplifies it, adds technical lighting, camera, and texture details, structures it (separating the positive prompt from the negative one), and finally sends that professional prompt to the GPU.
 
-        When to use it: When you have a general idea and want the AI to do the hard work of writing the "Perfect Prompt" using the graphic model you have previously selected.
+    When to use it: When you have a general idea and want the AI to do the hard work of writing the "Perfect Prompt" using the graphic model you have previously selected.
 
-    ⚡ The /gpu command (Raw Generation)
+⚡ The /gpu command (Raw Generation)
 
-        Usage: /gpu 1girl, cinematic lighting, masterpiece, 8k, highly detailed
+    Usage: /gpu 1girl, cinematic lighting, masterpiece, 8k, highly detailed
 
-        What it does: Completely bypasses the AI's brain. It takes the text exactly as you wrote it and sends it directly to the ComfyUI queue.
+    What it does: Completely bypasses the AI's brain. It takes the text exactly as you wrote it and sends it directly to the ComfyUI queue.
 
-        When to use it: When you already have a super specific and tested prompt (e.g., copied from Civitai) and you don't want the LLM to alter a single comma of your text.
-        (Note: Both commands will respect the Graphic Model, Aspect Ratio, and Batch Size you currently have selected in the panel).
+    When to use it: When you already have a super specific and tested prompt (e.g., copied from Civitai) and you don't want the LLM to alter a single comma of your text.
+
+(Note: Both commands will respect the Graphic Model, Aspect Ratio, and Batch Size you currently have selected in the panel).
 
 ## 3. 🤖 The Auto-Architect (Autopilot)
 
@@ -39,19 +40,19 @@ While the previous commands require you to manually choose which graphic model t
 
     Chain reaction magic:
 
-        The AI automatically chooses the best model for the job (e.g., if you ask for a "logo", it will select a model with the "graphic design" tag).
+    The AI automatically chooses the best model for the job (e.g., if you ask for a "logo", it will select a model with the "graphic design" tag).
 
-        It automatically changes the interface and adjusts the perfect resolution (square, portrait, or landscape).
+    It automatically changes the interface and adjusts the perfect resolution (square, portrait, or landscape).
 
-        It writes the professional prompt.
+    It writes the professional prompt.
 
-        It triggers the GPU on its own, delivering the final image without you having to touch a single technical setting.
+    It triggers the GPU on its own, delivering the final image without you having to touch a single technical setting.
 
 ## 4. Personalities and Roles (Prompt Engineering)
 
 By default, the chat uses the "General Assistant" role. However, the true orchestrating power (especially useful for advanced users) is unleashed by creating your own Roles from the Administration Panel.
 
-How to create an Advanced Role
+How to create an Advanced Role:
 
     Go to the Admin Panel > Prompts & Personalities.
 
