@@ -14,7 +14,7 @@ Antes de aplicar herramientas complejas, debes entender los controles fundamenta
 
 ---
 
-## 2. Generación de Vídeo Cinemático (Wan / LTX)
+## 2. Generación de Vídeo Cinemático (Wan / LTX / Minimax H3)
 La generación de vídeo está desbloqueada en la versión PRO y requiere un control estricto de la memoria de tu tarjeta gráfica (VRAM).
 
 - **FPS (Frames Per Second):** Define la fluidez. `8 FPS` dará un efecto Stop-Motion, mientras que `24 FPS` o `30 FPS` darán un acabado de cine o televisión. A mayor FPS, mayor tiempo de renderizado y consumo de memoria.
