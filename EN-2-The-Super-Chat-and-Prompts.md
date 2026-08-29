@@ -6,9 +6,9 @@ The Super-Chat is not just a simple conversational assistant; it is the multimod
 
 The chat is designed to ingest multiple data types and process them using your Main LLM Model (the one selected in the top dropdown, such as gemma-27b or qwen2.5-vl).
 
-    Document Analysis (PDF, Word, TXT): You can drag and drop or attach text files. The application will extract the content and inject it into the AI's context. This is ideal for asking the assistant: "Read this PDF and extract 5 key scenes to generate illustrations."
+* Document Analysis (PDF, Word, TXT): You can drag and drop or attach text files. The application will extract the content and inject it into the AI's context. This is ideal for asking the assistant: "Read this PDF and extract 5 key scenes to generate illustrations."
 
-    Deep Vision (Images): If you attach an image to the chat, the application will call your main multimodal model. Unlike SYS_VISION (which only extracts tags in the background for other tools), the chat model will perform a literary and conversational analysis. You can ask: "Analyze the lighting style of this photo and compare it to 80s cinema."
+* Deep Vision (Images): If you attach an image to the chat, the application will call your main multimodal model. Unlike SYS_VISION (which only extracts tags in the background for other tools), the chat model will perform a literary and conversational analysis. You can ask: "Analyze the lighting style of this photo and compare it to 80s cinema."
 
 ## 2. Direct Rendering Commands
 
@@ -16,19 +16,19 @@ The magic of the Super-Chat lies in its ability to jump from text to graphic gen
 
 🪄 The /img command (Assisted Generation)
 
-    Usage: /img An astronaut drinking coffee on Mars
+Usage: /img An astronaut drinking coffee on Mars
 
-    What it does: Intercepts your message and sends it to your AI. It takes your basic idea, amplifies it, adds technical lighting, camera, and texture details, structures it (separating the positive prompt from the negative one), and finally sends that professional prompt to the GPU.
+What it does: Intercepts your message and sends it to your AI. It takes your basic idea, amplifies it, adds technical lighting, camera, and texture details, structures it (separating the positive prompt from the negative one), and finally sends that professional prompt to the GPU.
 
-    When to use it: When you have a general idea and want the AI to do the hard work of writing the "Perfect Prompt" using the graphic model you have previously selected.
+When to use it: When you have a general idea and want the AI to do the hard work of writing the "Perfect Prompt" using the graphic model you have previously selected.
 
 ⚡ The /gpu command (Raw Generation)
 
-    Usage: /gpu 1girl, cinematic lighting, masterpiece, 8k, highly detailed
+Usage: /gpu 1girl, cinematic lighting, masterpiece, 8k, highly detailed
 
-    What it does: Completely bypasses the AI's brain. It takes the text exactly as you wrote it and sends it directly to the ComfyUI queue.
+What it does: Completely bypasses the AI's brain. It takes the text exactly as you wrote it and sends it directly to the ComfyUI queue.
 
-    When to use it: When you already have a super specific and tested prompt (e.g., copied from Civitai) and you don't want the LLM to alter a single comma of your text.
+When to use it: When you already have a super specific and tested prompt (e.g., copied from Civitai) and you don't want the LLM to alter a single comma of your text.
 
 (Note: Both commands will respect the Graphic Model, Aspect Ratio, and Batch Size you currently have selected in the panel).
 
@@ -36,9 +36,9 @@ The magic of the Super-Chat lies in its ability to jump from text to graphic gen
 
 While the previous commands require you to manually choose which graphic model to use, the Auto-Architect (the magic wand button in the text panel) is designed for users who want perfect results with "Zero Configuration".
 
-    How does Semantic Routing work?: When you type an idea and click the Auto-Architect, the system wakes up the SYS_LLM (your logical system AI). This AI analyzes your request and reads the Tags of all the models you have installed in your database.
+How does Semantic Routing work?: When you type an idea and click the Auto-Architect, the system wakes up the SYS_LLM (your logical system AI). This AI analyzes your request and reads the Tags of all the models you have installed in your database.
 
-    Chain reaction magic:
+Chain reaction magic:
 
     The AI automatically chooses the best model for the job (e.g., if you ask for a "logo", it will select a model with the "graphic design" tag).
 
