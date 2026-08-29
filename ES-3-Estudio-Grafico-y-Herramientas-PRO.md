@@ -6,7 +6,7 @@ El Estudio Gráfico es el motor de renderizado de Garty's Architect. Aquí es do
 
 Antes de aplicar herramientas complejas, debes entender los controles fundamentales del panel superior y la barra de herramientas:
 
-* Proporción (Aspect Ratio): El sistema calcula automáticamente las resoluciones óptimas basadas en la arquitectura del modelo. Por ejemplo, un cuadrado (1:1) en SD 1.5 generará 512x512, mientras que en SDXL o Flux generará 1024x1024.
+- ** Proporción (Aspect Ratio): El sistema calcula automáticamente las resoluciones óptimas basadas en la arquitectura del modelo. Por ejemplo, un cuadrado (1:1) en SD 1.5 generará 512x512, mientras que en SDXL o Flux generará 1024x1024.
 * Semilla (Seed): Por defecto en -1 (Aleatorio). Si una imagen te gusta mucho y quieres hacer ligeras variaciones (añadiendo o quitando detalles en el prompt), busca la imagen en tu Historial, copia su Semilla y pégala aquí. El motor mantendrá la misma composición general.
 * Ajustes de Motor (Samplers y Schedulers): Si despliegas este panel, podrás sobreescribir los ajustes de fábrica del modelo. Tip Avanzado: Para modelos SDXL fotorealistas, usa dpmpp_2m_sde + karras. Para modelos Flux, mantén siempre euler + simple.
 * Estilos y Presets Personales (Acumulables): Selecciona de un menú desplegable multitud de estilos visuales predefinidos (ej. Fooocus Cinematic, Masterpiece, Art Deco). Puedes apilar varios estilos a la vez y la IA los combinará automáticamente en tu generación sin que tengas que escribirlos a mano en el prompt.
