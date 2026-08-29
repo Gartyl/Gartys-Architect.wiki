@@ -14,7 +14,7 @@ Before applying complex tools, you must understand the fundamental controls on t
 
 ---
 
-## 2. Cinematic Video Generation (Wan / LTX)
+## 2. Cinematic Video Generation (Wan / LTX / Minimax H3)
 Video generation is unlocked in the PRO version and requires strict control of your graphics card memory (VRAM).
 
 - **FPS (Frames Per Second):** Defines the fluidity. `8 FPS` will give a Stop-Motion effect, while `24 FPS` or `30 FPS` will provide a cinema or television finish. Higher FPS means longer rendering times and higher memory consumption.
