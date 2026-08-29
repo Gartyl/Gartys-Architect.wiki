@@ -45,17 +45,17 @@ By default, the chat uses the "General Assistant" role. However, the true orches
 
 How to create an Advanced Role:
 
-1. Go to the Admin Panel > Prompts & Personalities.
-2. Click on Write New Personality / Prompt.
-3. Select the Type: Chat Personality.
-4. In the text area, you must be extremely clear. Golden rule: Use modular structures to avoid hallucinations from the local model.
+1. 1. Go to the Admin Panel > Prompts & Personalities.
+1. 2. Click on Write New Personality / Prompt.
+1. 3. Select the Type: Chat Personality.
+1. 4. In the text area, you must be extremely clear. Golden rule: Use modular structures to avoid hallucinations from the local model.
 
 Recommended Structure:
 Plaintext
 
-[ROLE]: You are an expert Director of Photography working as an AI assistant.
-[CONTEXT]: The user will ask you for movie scene ideas.
-[TASK]: You must propose framing, lens types (e.g., 35mm, 50mm), and cinematic color schemes.
-[CONSTRAINTS]: ALWAYS respond in a professional tone, using technical film jargon, strictly in English.
+`[ROLE]: You are an expert Director of Photography working as an AI assistant.`
+`[CONTEXT]: The user will ask you for movie scene ideas.`
+`[TASK]: You must propose framing, lens types (e.g., 35mm, 50mm), and cinematic color schemes.`
+`[CONSTRAINTS]: ALWAYS respond in a professional tone, using technical film jargon, strictly in English.`
 
 When you save this prompt, it will automatically appear in the "ASSISTANT CHARACTER / ROLE" dropdown of your main interface. Everything you discuss with the model from that moment on, or the images you ask it to structure with /img, will be heavily influenced by these master rules.
