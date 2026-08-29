@@ -35,9 +35,9 @@ While the previous commands require you to manually choose which graphic model t
 * Chain reaction magic:
 
 1. The AI automatically chooses the best model for the job (e.g., if you ask for a "logo", it will select a model with the "graphic design" tag).
-2. It automatically changes the interface and adjusts the perfect resolution (square, portrait, or landscape).
-3. It writes the professional prompt.
-4. It triggers the GPU on its own, delivering the final image without you having to touch a single technical setting.
+1. It automatically changes the interface and adjusts the perfect resolution (square, portrait, or landscape).
+1. It writes the professional prompt.
+1. It triggers the GPU on its own, delivering the final image without you having to touch a single technical setting.
 
 ## 4. Personalities and Roles (Prompt Engineering)
 
@@ -45,10 +45,10 @@ By default, the chat uses the "General Assistant" role. However, the true orches
 
 How to create an Advanced Role:
 
-1. 1. Go to the Admin Panel > Prompts & Personalities.
-1. 2. Click on Write New Personality / Prompt.
-1. 3. Select the Type: Chat Personality.
-1. 4. In the text area, you must be extremely clear. Golden rule: Use modular structures to avoid hallucinations from the local model.
+1. Go to the Admin Panel > Prompts & Personalities.
+1. Click on Write New Personality / Prompt.
+1. Select the Type: Chat Personality.
+1. In the text area, you must be extremely clear. Golden rule: Use modular structures to avoid hallucinations from the local model.
 
 Recommended Structure:
 Plaintext
