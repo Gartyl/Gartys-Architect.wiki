@@ -56,6 +56,6 @@ Plaintext
 `[ROLE]: You are an expert Director of Photography working as an AI assistant.
 [CONTEXT]: The user will ask you for movie scene ideas.
 [TASK]: You must propose framing, lens types (e.g., 35mm, 50mm), and cinematic color schemes.
-[CONSTRAINTS]: ALWAYS respond in a professional tone, using technical film jargon, strictly in English.
+[CONSTRAINTS]: ALWAYS respond in a professional tone, using technical film jargon, strictly in English.`
 
 When you save this prompt, it will automatically appear in the "ASSISTANT CHARACTER / ROLE" dropdown of your main interface. Everything you discuss with the model from that moment on, or the images you ask it to structure with /img, will be heavily influenced by these master rules.
