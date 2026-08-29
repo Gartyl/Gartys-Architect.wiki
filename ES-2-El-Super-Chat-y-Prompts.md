@@ -6,9 +6,8 @@ El Súper-Chat no es un simple asistente conversacional; es el centro de mandos 
 
 El chat está diseñado para ingerir múltiples tipos de datos y procesarlos utilizando tu Modelo LLM Principal (el que tengas seleccionado en el desplegable superior, como gemma-27b o qwen2.5-vl).
 
-    Análisis de Documentos (PDF, Word, TXT): Puedes arrastrar o adjuntar archivos de texto. La aplicación extraerá el contenido y lo inyectará en el contexto de la IA. Es ideal para pedirle al asistente: "Lee este PDF y extrae 5 escenas clave para generar ilustraciones".
-
-    Visión Profunda (Imágenes): Si adjuntas una imagen al chat, la aplicación llamará a tu modelo multimodal principal. A diferencia del SYS_VISION (que solo extrae etiquetas en la sombra para otras herramientas), el modelo del chat realizará un análisis literario y conversacional. Puedes pedirle: "Analiza el estilo de iluminación de esta foto y compáralo con el cine de los años 80".
+* Análisis de Documentos (PDF, Word, TXT): Puedes arrastrar o adjuntar archivos de texto. La aplicación extraerá el contenido y lo inyectará en el contexto de la IA. Es ideal para pedirle al asistente: "Lee este PDF y extrae 5 escenas clave para generar ilustraciones".
+* Visión Profunda (Imágenes): Si adjuntas una imagen al chat, la aplicación llamará a tu modelo multimodal principal. A diferencia del SYS_VISION (que solo extrae etiquetas en la sombra para otras herramientas), el modelo del chat realizará un análisis literario y conversacional. Puedes pedirle: "Analiza el estilo de iluminación de esta foto y compáralo con el cine de los años 80".
 
 ## 2. Comandos de Renderizado Directo
 
