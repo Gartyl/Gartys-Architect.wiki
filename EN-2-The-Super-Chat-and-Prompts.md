@@ -7,7 +7,6 @@ The Super-Chat is not just a simple conversational assistant; it is the multimod
 The chat is designed to ingest multiple data types and process them using your Main LLM Model (the one selected in the top dropdown, such as gemma-27b or qwen2.5-vl).
 
 * Document Analysis (PDF, Word, TXT): You can drag and drop or attach text files. The application will extract the content and inject it into the AI's context. This is ideal for asking the assistant: "Read this PDF and extract 5 key scenes to generate illustrations."
-
 * Deep Vision (Images): If you attach an image to the chat, the application will call your main multimodal model. Unlike SYS_VISION (which only extracts tags in the background for other tools), the chat model will perform a literary and conversational analysis. You can ask: "Analyze the lighting style of this photo and compare it to 80s cinema."
 
 ## 2. Direct Rendering Commands
@@ -35,10 +34,10 @@ While the previous commands require you to manually choose which graphic model t
 * How does Semantic Routing work?: When you type an idea and click the Auto-Architect, the system wakes up the SYS_LLM (your logical system AI). This AI analyzes your request and reads the Tags of all the models you have installed in your database.
 * Chain reaction magic:
 
-> 1. The AI automatically chooses the best model for the job (e.g., if you ask for a "logo", it will select a model with the "graphic design" tag).
-> 2. It automatically changes the interface and adjusts the perfect resolution (square, portrait, or landscape).
-> 3. It writes the professional prompt.
-> 4. It triggers the GPU on its own, delivering the final image without you having to touch a single technical setting.
+1. The AI automatically chooses the best model for the job (e.g., if you ask for a "logo", it will select a model with the "graphic design" tag).
+2. It automatically changes the interface and adjusts the perfect resolution (square, portrait, or landscape).
+3. It writes the professional prompt.
+4. It triggers the GPU on its own, delivering the final image without you having to touch a single technical setting.
 
 ## 4. Personalities and Roles (Prompt Engineering)
 
@@ -46,13 +45,10 @@ By default, the chat uses the "General Assistant" role. However, the true orches
 
 How to create an Advanced Role:
 
-    Go to the Admin Panel > Prompts & Personalities.
-
-    Click on Write New Personality / Prompt.
-
-    Select the Type: Chat Personality.
-
-    In the text area, you must be extremely clear. Golden rule: Use modular structures to avoid hallucinations from the local model.
+1. Go to the Admin Panel > Prompts & Personalities.
+2. Click on Write New Personality / Prompt.
+3. Select the Type: Chat Personality.
+4. In the text area, you must be extremely clear. Golden rule: Use modular structures to avoid hallucinations from the local model.
 
 Recommended Structure:
 Plaintext
