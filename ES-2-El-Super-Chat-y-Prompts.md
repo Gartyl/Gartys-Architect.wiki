@@ -1,4 +1,4 @@
-💬 2. El Súper-Chat y Prompts
+# 💬 2. El Súper-Chat y Prompts
 
 El Súper-Chat no es un simple asistente conversacional; es el centro de mandos multimodal de Garty's Architect. Desde esta interfaz puedes analizar documentos, debatir ideas y enviar órdenes de renderizado directamente a la tarjeta gráfica sin tocar un solo ajuste visual.
 1. Interacción Multimodal (Archivos y Visión)
