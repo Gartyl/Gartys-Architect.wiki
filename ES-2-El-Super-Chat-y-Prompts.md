@@ -13,30 +13,26 @@ El chat está diseñado para ingerir múltiples tipos de datos y procesarlos uti
 
 La magia del Súper-Chat reside en su capacidad para saltar del texto a la generación gráfica instantáneamente. Para ello, existen dos comandos esenciales que debes escribir al inicio de tu mensaje:
 
-    🪄 El comando /img (Generación Asistida)
+🪄 El comando /img (Generación Asistida)
 
-        Uso: /img Un astronauta tomando un café en Marte
+* Uso: /img Un astronauta tomando un café en Marte
+* ¿Qué hace?: Intercepta tu mensaje y se lo envía a tu IA. Coge tu idea básica, la amplifica, le añade detalles técnicos de iluminación, cámara y texturas, la estructura (separando el prompt positivo del negativo) y, finalmente, envía ese prompt profesional a la GPU.
+* Cuándo usarlo: Cuando tienes una idea general y quieres que la IA haga el trabajo duro de redactar el "Prompt Perfecto" usando el modelo gráfico que tú ya has seleccionado previamente.
 
-        ¿Qué hace?: Intercepta tu mensaje y se lo envía a tu IA. Coge tu idea básica, la amplifica, le añade detalles técnicos de iluminación, cámara y texturas, la estructura (separando el prompt positivo del negativo) y, finalmente, envía ese prompt profesional a la GPU.
+⚡ El comando /gpu (Generación Cruda)
 
-        Cuándo usarlo: Cuando tienes una idea general y quieres que la IA haga el trabajo duro de redactar el "Prompt Perfecto" usando el modelo gráfico que tú ya has seleccionado previamente.
+* Uso: /gpu 1girl, cinematic lighting, masterpiece, 8k, highly detailed
+* ¿Qué hace?: Se salta completamente el cerebro de la IA. Coge el texto exactamente como lo has escrito y lo envía a la cola de ComfyUI.
+* Cuándo usarlo: Cuando ya tienes un prompt súper específico y probado (por ejemplo, copiado de Civitai) y no quieres que el LLM altere ni una sola coma de tu texto.
 
-    ⚡ El comando /gpu (Generación Cruda)
-
-        Uso: /gpu 1girl, cinematic lighting, masterpiece, 8k, highly detailed
-
-        ¿Qué hace?: Se salta completamente el cerebro de la IA. Coge el texto exactamente como lo has escrito y lo envía a la cola de ComfyUI.
-
-        Cuándo usarlo: Cuando ya tienes un prompt súper específico y probado (por ejemplo, copiado de Civitai) y no quieres que el LLM altere ni una sola coma de tu texto.
-        (Nota: Ambos comandos respetarán el Modelo Gráfico, la Proporción y la Cantidad de imágenes que tengas seleccionados en el panel).
+(Nota: Ambos comandos respetarán el Modelo Gráfico, la Proporción y la Cantidad de imágenes que tengas seleccionados en el panel).
 
 ## 3. 🤖 El Auto-Arquitecto (Piloto Automático)
 
 Mientras que los comandos anteriores requieren que tú elijas qué modelo gráfico usar, el Auto-Arquitecto (el botón de la varita mágica en el panel de texto) está diseñado para usuarios que quieren resultados perfectos con "Cero Configuración".
 
-    ¿Cómo funciona el Enrutamiento Semántico?: Al escribir una idea y pulsar el Auto-Arquitecto, el sistema despierta al SYS_LLM (tu IA lógica de sistema). Esta IA analiza tu petición y lee las etiquetas (Tags) de todos los modelos que tienes instalados en tu base de datos.
-
-    Magia en cadena:
+* ¿Cómo funciona el Enrutamiento Semántico?: Al escribir una idea y pulsar el Auto-Arquitecto, el sistema despierta al SYS_LLM (tu IA lógica de sistema). Esta IA analiza tu petición y lee las etiquetas (Tags) de todos los modelos que tienes instalados en tu base de datos.
+* Magia en cadena:
 
         La IA elige automáticamente el mejor modelo para el trabajo (ej. si pides un "logo", seleccionará un modelo con el tag "diseño gráfico").
 
