@@ -34,13 +34,10 @@ Mientras que los comandos anteriores requieren que tú elijas qué modelo gráfi
 * ¿Cómo funciona el Enrutamiento Semántico?: Al escribir una idea y pulsar el Auto-Arquitecto, el sistema despierta al SYS_LLM (tu IA lógica de sistema). Esta IA analiza tu petición y lee las etiquetas (Tags) de todos los modelos que tienes instalados en tu base de datos.
 * Magia en cadena:
 
-        La IA elige automáticamente el mejor modelo para el trabajo (ej. si pides un "logo", seleccionará un modelo con el tag "diseño gráfico").
-
-        Cambia automáticamente la interfaz y ajusta la resolución perfecta (cuadrada, retrato o paisaje).
-
-        Redacta el prompt profesional.
-
-        Dispara la GPU por sí sola, entregándote la imagen final sin que hayas tenido que tocar ni un solo ajuste técnico.
+1. La IA elige automáticamente el mejor modelo para el trabajo (ej. si pides un "logo", seleccionará un modelo con el tag "diseño gráfico").
+1. Cambia automáticamente la interfaz y ajusta la resolución perfecta (cuadrada, retrato o paisaje).
+1. Redacta el prompt profesional.
+1. Dispara la GPU por sí sola, entregándote la imagen final sin que hayas tenido que tocar ni un solo ajuste técnico.
 
 ## 4. Personalidades y Roles (Prompt Engineering)
 
@@ -48,16 +45,20 @@ Por defecto, el chat utiliza el rol "Asistente General". Sin embargo, el verdade
 
 Cómo crear un Rol Avanzado
 
-    Ve al Panel de Administración > Prompts & Personalidades.
-
-    Haz clic en Redactar Nueva Personalidad / Prompt.
-
-    Selecciona el Tipo: Personalidad de Chat.
-
-    En el área de texto, debes ser extremadamente claro. Regla de oro: Usa estructuras modulares para evitar alucinaciones del modelo local.
+1. Ve al Panel de Administración > Prompts & Personalidades.
+1. Haz clic en Redactar Nueva Personalidad / Prompt.
+1. Selecciona el Tipo: Personalidad de Chat.
+1. En el área de texto, debes ser extremadamente claro. Regla de oro: Usa estructuras modulares para evitar alucinaciones del modelo local.
 
 Estructura Recomendada:
-Plaintext
+
+`[ROLE]: You are an expert Director of Photography working as an AI assistant.`
+
+`[CONTEXT]: The user will ask you for movie scene ideas.`
+
+`[TASK]: You must propose framing, lens types (e.g., 35mm, 50mm), and cinematic color schemes.`
+
+`[CONSTRAINTS]: ALWAYS respond in a professional tone, using technical film jargon, strictly in English.`
 
 [ROL]: Eres un Director de Fotografía experto trabajando como asistente de IA.
 [CONTEXTO]: El usuario te pedirá ideas para escenas de películas.
