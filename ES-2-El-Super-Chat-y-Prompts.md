@@ -2,7 +2,7 @@
 
 El Súper-Chat no es un simple asistente conversacional; es el centro de mandos multimodal de Garty's Architect. Desde esta interfaz puedes analizar documentos, debatir ideas y enviar órdenes de renderizado directamente a la tarjeta gráfica sin tocar un solo ajuste visual.
 
-### 1. Interacción Multimodal (Archivos y Visión)
+## 1. Interacción Multimodal (Archivos y Visión)
 
 El chat está diseñado para ingerir múltiples tipos de datos y procesarlos utilizando tu Modelo LLM Principal (el que tengas seleccionado en el desplegable superior, como gemma-27b o qwen2.5-vl).
 
@@ -10,7 +10,7 @@ El chat está diseñado para ingerir múltiples tipos de datos y procesarlos uti
 
     Visión Profunda (Imágenes): Si adjuntas una imagen al chat, la aplicación llamará a tu modelo multimodal principal. A diferencia del SYS_VISION (que solo extrae etiquetas en la sombra para otras herramientas), el modelo del chat realizará un análisis literario y conversacional. Puedes pedirle: "Analiza el estilo de iluminación de esta foto y compáralo con el cine de los años 80".
 
-2. Comandos de Renderizado Directo
+## 2. Comandos de Renderizado Directo
 
 La magia del Súper-Chat reside en su capacidad para saltar del texto a la generación gráfica instantáneamente. Para ello, existen dos comandos esenciales que debes escribir al inicio de tu mensaje:
 
@@ -31,7 +31,7 @@ La magia del Súper-Chat reside en su capacidad para saltar del texto a la gener
         Cuándo usarlo: Cuando ya tienes un prompt súper específico y probado (por ejemplo, copiado de Civitai) y no quieres que el LLM altere ni una sola coma de tu texto.
         (Nota: Ambos comandos respetarán el Modelo Gráfico, la Proporción y la Cantidad de imágenes que tengas seleccionados en el panel).
 
-3. 🤖 El Auto-Arquitecto (Piloto Automático)
+## 3. 🤖 El Auto-Arquitecto (Piloto Automático)
 
 Mientras que los comandos anteriores requieren que tú elijas qué modelo gráfico usar, el Auto-Arquitecto (el botón de la varita mágica en el panel de texto) está diseñado para usuarios que quieren resultados perfectos con "Cero Configuración".
 
@@ -47,7 +47,7 @@ Mientras que los comandos anteriores requieren que tú elijas qué modelo gráfi
 
         Dispara la GPU por sí sola, entregándote la imagen final sin que hayas tenido que tocar ni un solo ajuste técnico.
 
-4. Personalidades y Roles (Prompt Engineering)
+## 4. Personalidades y Roles (Prompt Engineering)
 
 Por defecto, el chat utiliza el rol "Asistente General". Sin embargo, el verdadero poder orquestador (especialmente útil para usuarios avanzados) se despliega al crear tus propios Roles desde el Panel de Administración.
 
