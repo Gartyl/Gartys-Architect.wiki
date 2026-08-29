@@ -11,8 +11,9 @@ Antes de aplicar herramientas complejas, debes entender los controles fundamenta
 * Ajustes de Motor (Samplers y Schedulers): Si despliegas este panel, podrás sobreescribir los ajustes de fábrica del modelo. Tip Avanzado: Para modelos SDXL fotorealistas, usa dpmpp_2m_sde + karras. Para modelos Flux, mantén siempre euler + simple.
 * Estilos y Presets Personales (Acumulables): Selecciona de un menú desplegable multitud de estilos visuales predefinidos (ej. Fooocus Cinematic, Masterpiece, Art Deco). Puedes apilar varios estilos a la vez y la IA los combinará automáticamente en tu generación sin que tengas que escribirlos a mano en el prompt.
 * Botones Inferiores (Wildcards y Multicarga):
-** Wildcards: Te permite inyectar variables dinámicas en tus prompts para generar resultados aleatorios y creativos en cada renderizado.
-** Multicarga: Activa la bandeja de entrada para subir varias imágenes a la vez, esencial para herramientas de promediado de estilo.
+
+> * Wildcards: Te permite inyectar variables dinámicas en tus prompts para generar resultados aleatorios y creativos en cada renderizado.
+> * Multicarga: Activa la bandeja de entrada para subir varias imágenes a la vez, esencial para herramientas de promediado de estilo.
 
 ## 2. Generación de Vídeo Cinemático (Wan / LTX / Minimax H3)
 
