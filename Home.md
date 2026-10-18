@@ -2,7 +2,7 @@
 
 Here you will find the complete documentation, guides, and tutorials to master the ultimate AI Studio.
 
-### 🇬🇧 English Documentation
+### 🇬🇧 English Documentation - Draft
 * [[1. Setup and Installation | EN 1 Setup and Installation]]
 * [[2. The Super-Chat & Prompts | EN 2 The Super Chat and Prompts]]
 * [[3. Graphic Studio & PRO Tools | EN 3 Graphic Studio and PRO Tools]]
@@ -11,7 +11,7 @@ Here you will find the complete documentation, guides, and tutorials to master t
 
 ---
 
-### 🇪🇸 Manual en Español
+### 🇪🇸 Manual en Español - Draft
 * [[1. Instalación y Arranque | ES 1 Instalación y Arranque]]
 * [[2. El Súper-Chat y Prompts | ES 2 El Super Chat y Prompts]]
 * [[3. Estudio Gráfico y Herramientas PRO | ES 3 Estudio Grafico y Herramientas PRO]]
