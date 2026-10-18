@@ -15,5 +15,5 @@ Here you will find the complete documentation, guides, and tutorials to master t
 * [[🚀 1. Instalación, Arquitectura y Configuración Inicial | ES 1. Instalación, Arquitectura y Configuración Inicial]]
 * [[💬 2. El Súper-Chat Multimodal, RAG y el Arquitecto de Prompts | ES 2. El Súper‐Chat Multimodal, RAG y el Arquitecto de Prompts]]
 * [[🎨 3. Estudio Gráfico, Vídeo Cinemático, Audio Pro y Herramientas Avanzadas | ES 3. Estudio Gráfico, Vídeo Cinemático, Audio Pro y Herramientas Avanzadas]]
-* [[4. Panel Admin y Gestión de Motores | ES 4 Panel Admin y Gestion]]
+* [[⚙️ 4. Panel de Administración, Gestión de Motores y Control de VRAM | ES 4. Panel de Administración, Gestión de Motores y Control de VRAM]]
 * [[5. Solución de Problemas | ES 5 Solucion de Problemas]]
