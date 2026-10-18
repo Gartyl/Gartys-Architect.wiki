@@ -14,6 +14,6 @@ Here you will find the complete documentation, guides, and tutorials to master t
 ### 🇪🇸 Manual en Español - Draft
 * [[🚀 1. Instalación, Arquitectura y Configuración Inicial | ES 1. Instalación, Arquitectura y Configuración Inicial]]
 * [[💬 2. El Súper-Chat Multimodal, RAG y el Arquitecto de Prompts | ES 2. El Súper‐Chat Multimodal, RAG y el Arquitecto de Prompts]]
-* [[3. Estudio Gráfico y Herramientas PRO | ES 3 Estudio Grafico y Herramientas PRO]]
+* [[🎨 3. Estudio Gráfico, Vídeo Cinemático, Audio Pro y Herramientas Avanzadas | ES 3. Estudio Gráfico, Vídeo Cinemático, Audio Pro y Herramientas Avanzadas]]
 * [[4. Panel Admin y Gestión de Motores | ES 4 Panel Admin y Gestion]]
 * [[5. Solución de Problemas | ES 5 Solucion de Problemas]]
