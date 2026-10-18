@@ -4,7 +4,7 @@ Here you will find the complete documentation, guides, and tutorials to master t
 
 ### 🇬🇧 English Documentation - Draft
 * [[🚀 1. Installation, Architecture and Initial Configuration | EN 1. Installation, Architecture and Initial Configuration]]
-* [[💬 2. The Multimodal Super-Chat, RAG and Prompt Architect | EN 2. The Multimodal Super-Chat, RAG, and Prompt Architect]]
+* [[💬 2. The Multimodal Super Chat, RAG, and Prompt Architect | EN 2. The Multimodal Super Chat, RAG, and Prompt Architect]]
 * [[🎨 3. Graphic Studio, Cinematic Video, Pro Audio, and Advanced Tools | EN 3. Graphic Studio, Cinematic Video, Pro Audio, and Advanced Tools]]
 * [[⚙️ 4. Admin Panel, Engine Management, and VRAM Control | EN 4. Admin Panel, Engine Management, and VRAM Control]]
 * [[🛠️ 5. Troubleshooting and FAQ | EN 5. Troubleshooting and FAQ]]
