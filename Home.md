@@ -12,7 +12,7 @@ Here you will find the complete documentation, guides, and tutorials to master t
 ---
 
 ### 🇪🇸 Manual en Español - Draft
-* [[1. 🚀 Instalación, Arquitectura y Puesta en Marcha | ES 1 Instalación, Arquitectura y Puesta en Marcha]]
+* [[🚀 1. Instalación, Arquitectura y Configuración Inicial | 🚀 1. Instalación, Arquitectura y Configuración Inicial]]
 * [[2. El Súper-Chat y Prompts | ES 2 El Super Chat y Prompts]]
 * [[3. Estudio Gráfico y Herramientas PRO | ES 3 Estudio Grafico y Herramientas PRO]]
 * [[4. Panel Admin y Gestión de Motores | ES 4 Panel Admin y Gestion]]
