@@ -3,11 +3,11 @@
 Here you will find the complete documentation, guides, and tutorials to master the ultimate AI Studio.
 
 ### 🇬🇧 English Documentation - Draft
-* [[1. Setup and Installation | EN 1 Setup and Installation]]
-* [[2. The Super-Chat & Prompts | EN 2 The Super Chat and Prompts]]
-* [[3. Graphic Studio & PRO Tools | EN 3 Graphic Studio and PRO Tools]]
-* [[4. Admin Panel & Engine Management | EN 4 Admin Panel and Management]]
-* [[5. Troubleshooting | EN 5 Troubleshooting]]
+* [[🚀 1. Installation, Architecture and Initial Configuration | EN 1. Installation, Architecture and Initial Configuration]]
+* [[💬 2. The Multimodal Super-Chat, RAG, and Prompt Architect | EN 2. The Multimodal Super-Chat, RAG, and Prompt Architect]]
+* [[🎨 3. Graphic Studio, Cinematic Video, Pro Audio, and Advanced Tools | EN 3. Graphic Studio, Cinematic Video, Pro Audio, and Advanced Tools]]
+* [[⚙️ 4. Admin Panel, Engine Management, and VRAM Control | EN 4. Admin Panel, Engine Management, and VRAM Control]]
+* [[🛠️ 5. Troubleshooting and FAQ | EN 5. Troubleshooting and FAQ]]
 
 ---
 
