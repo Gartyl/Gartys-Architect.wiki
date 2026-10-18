@@ -2,7 +2,7 @@
 
 Here you will find the complete documentation, guides, and tutorials to master the ultimate AI Studio.
 
-### 🇬🇧 English Documentation - Draft
+### 🇬🇧 English Documentation
 * [[🚀 1. Installation, Architecture and Initial Configuration | EN 1. Installation, Architecture and Initial Configuration]]
 * [[💬 2. The Multimodal Super Chat, RAG, and Prompt Architect | EN 2. The Multimodal Super Chat, RAG, and Prompt Architect]]
 * [[🎨 3. Graphic Studio, Cinematic Video, Pro Audio, and Advanced Tools | EN 3. Graphic Studio, Cinematic Video, Pro Audio, and Advanced Tools]]
