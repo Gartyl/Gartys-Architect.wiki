@@ -27,6 +27,9 @@ Before deploying neural injection modules, it's wise to master the core controls
 * **LoRA Chain (Dynamic Stacking):**
   * Add one or multiple LoRA modifiers simultaneously and regulate their individual weight (*Strength*). The backend will connect the nodes in series within ComfyUI and record which LoRAs and exact weights you used in the resulting image's metadata.
 
+> 💡 Pro Tip (Auto-detection and Custom Trigger Tags):
+When loading a LoRA, the system will automatically attempt to scan the file's internal metadata for its keywords (Trigger Words). However, many files do not include them, or you may prefer to define your own master tags. To do this, you can create a plain text file with the same path and exact name as the LoRA, but changing the extension to .txt (for example, my_secret_lora.txt next to my_secret_lora.safetensors). Any instruction, prompt, or keyword you write inside that .txt file will instantly appear as a visual helper in the panel when you load the LoRA from the interface.
+
 * **Accumulable Styles and Presets (Multi-Style Stacking):**
   * Select one or more predefined visual styles from the style selector (e.g., *Fooocus Cinematic*, *Cyberpunk Neon*, *Analogue Film*, *Art Deco*). You can stack several at once: the engine will transparently merge their positive and negative templates with your main prompt at the moment of firing.
 
