@@ -27,6 +27,9 @@ Antes de desplegar los módulos de inyección neuronal, conviene dominar los con
 * **Cadena de LoRAs (Apilamiento Dinámico):**
   * Añade uno o varios modificadores LoRA simultáneamente y regula su peso individual (*Strength*). El backend conectará los nodos en serie dentro de ComfyUI y registrará qué LoRAs y qué pesos exactos utilizaste dentro de los metadatos de la imagen resultante.
 
+> 💡 **Tip Pro (Autodetección y Etiquetas Trigger Personalizadas):**
+Al cargar un LoRA, el sistema intentará escanear automáticamente las metadatos internos del archivo en busca de sus palabras clave (Trigger Words). Sin embargo, muchos archivos no las incluyen o prefieres definir tus propias etiquetas maestras. Para ello, puedes crear un archivo de texto plano con la misma ruta y nombre exacto del LoRA, pero cambiando la extensión a .txt (por ejemplo, mi_lora_secreto.txt junto a mi_lora_secreto.safetensors). Cualquier instrucción, prompt o palabra clave que escribas dentro de ese .txt aparecerá reflejada al instante como ayuda visual en el panel cuando cargues el LoRA desde la interfaz.
+
 * **Estilos y Presets Acumulables (Multi-Style Stacking):**
   * Selecciona uno o varios estilos visuales predefinidos desde el selector de estilos (ej. *Fooocus Cinematic*, *Cyberpunk Neon*, *Analogue Film*, *Art Deco*). Puedes apilar varios a la vez: el motor fusionará sus plantillas positivas y negativas con tu prompt principal de forma transparente en el momento del disparo.
 
