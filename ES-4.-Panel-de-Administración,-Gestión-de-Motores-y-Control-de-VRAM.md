@@ -21,35 +21,35 @@ Para ahorrarte el proceso manual de descargar archivos pesados en el navegador y
 
 ## 4.2. 🧠 Gestión Avanzada de Motores IA (Pestaña «Motores IA»)
 
-Dado que Garty's Architect es 100% agnóstico, desde esta pestaña puedes registrar, editar, encender/apagar (*Activo*) o eliminar cualquier modelo de Ollama o ComfyUI que tengas en tu disco duro.
+Dado que Garty's Architect es 100% agnóstico y cuenta con **fallbacks automáticos inteligentes**, la plataforma funciona a la perfección desde el primer momento sin necesidad de rellenar prácticamente nada de forma manual. Los codificadores de texto (`Text Encoders`), los `VAE`, etc., utilizan los valores predeterminados de la arquitectura en la inmensa mayoría de los casos, por lo que rara vez será necesario configurarlos de forma explícita. Del mismo modo, las reglas avanzadas del arquitecto no son obligatorias gracias a la existencia de **Prompts modulares específicos para cada tipo de arquitectura** (`SDXL`, `DiT`, etc.).
 
 Al crear o editar un modelo, dispones de un conjunto de parámetros avanzados que automatizan por completo el comportamiento de la aplicación:
 
-### 1. Identificación y Arquitectura (*Unbundled*, VAE y Text Encoders)
+### 1. Identificación, Hash Automático e Interfaz (*Unbundled*, VAE y Text Encoders)
 * **Nombre Visual y Nombre de Archivo:**
-  * Para ComfyUI, escribe el nombre exacto del archivo incluyendo su extensión (ej. `juggernautXL_v9.safetensors` o `minimax_h3_q4_k_m.gguf`). Si está dentro de una subcarpeta de `unet`, indícalo (ej. `unet/flux1-dev.safetensors`).
+  * Para ComfyUI, escribe el nombre exacto del archivo incluyendo su extensión (ej. `juggernautXL_v9.safetensors` o `minimax_h3_q4_k_m.gguf`). Si está dentro de una subcarpeta de `unet`, indícalo (ej. `Flux/flux1-dev.safetensors`).
   * Para Ollama, escribe el tag exacto que devuelve el comando `ollama list` (ej. `qwen2.5-vl:7b` o `deepseek-r1:14b`).
 * **Motor y Categoría (Rol del Sistema):**
   * Define si pertenece a `ollama` (`LLM`, `SYS_LLM`, `SYS_VISION`) o a `comfyui` (`Checkpoints`, `Flux / DiT`, `Video`, `SYS_REFINER`).
 * **Casilla «Modelo Desmembrado (Unbundled / UNET)»:**
-  * *Desmarcada (0):* Para Checkpoints clásicos todo-en-uno (SD 1.5 o SDXL) que llevan el modelo, el CLIP y el VAE empaquetados en un único archivo.
-  * *Marcada (1):* Obligatoria para arquitecturas modernas de difusión por transformadores (Flux, Chroma, Z-Image, Qwen-Image, Anima, Wan, Hunyuan, MiniMax). Al activarla, le indicas a Garty's Architect que debe construir el workflow separando el cargador de pesos (`UNETLoader` o `UnetLoaderGGUF`) de los codificadores de texto y del VAE.
+  * *¿Cuándo es necesario?* Tras exhaustivas pruebas en la plataforma, este interruptor raramente es necesario activarlo en los modelos actuales ya que el sistema detecta de forma nativa la estructura interna del archivo físico en disco. Se reserva exclusivamente para casos de arquitecturas muy particulares que exijan separar de forma manual el UNET de los componentes de codificación.
+* **Hash de Civitai (Autodetección y Modo Manual):**
+  * Por defecto, el sistema calcula automáticamente el hash SHA-256 (`AutoV2`) del archivo en disco de forma interna. No obstante, si estás utilizando una **compilación alternativa o recompilada** del modelo (cuyo binario o cabecera difiere de la oficial en Civitai), puedes introducir y sobrescribir el hash de forma manual en esta casilla para asegurar el reconocimiento de la ficha.
 * **Campos VAE Requerido y Text Encoders:**
-  * Permiten especificar qué archivo VAE exacto (ej. `ae.safetensors`) y qué codificadores de texto (ej. `t5xxl_fp8_e4m3fn.safetensors`, `clip_l.safetensors`) necesita ese modelo concreto. Así puedes convivir con múltiples arquitecturas DiT distintas sin tener que recablear nada a mano.
+  * Opcionales. Permiten especificar un archivo VAE o codificadores de texto concretos únicamente si quieres desviar el comportamiento por defecto de la arquitectura.
 
-### 2. Ajustes de Fábrica del Modelo (Autoconfiguración de Interfaz)
-Puedes definir los valores óptimos de renderizado para cada modelo:
+### 2. Ajustes de Fábrica y Control de Fragmentos de Vídeo (*Max Frames*)
+Puedes definir los valores óptimos de renderizado y la gestión de memoria temporal para cada modelo:
 * **Default Steps, Default CFG, Default Sampler, Default Scheduler y Default Denoise:**
-  * Si rellenas estos campos en la ficha de un modelo, cada vez que lo elijas en el Estudio Gráfico la interfaz cambiará sola sus controles a estos valores exactos (por ejemplo, poniendo CFG 1.0 y `euler` + `simple` automáticamente al elegir Flux, y volviendo a CFG 6.0 y `dpmpp_2m_sde` + `karras` al cambiar a un modelo SDXL). Si los dejas en blanco, el sistema respetará los valores generales que tengas en pantalla.
+  * Configuran los valores predeterminados al seleccionar el modelo en el Estudio Gráfico.
+* **Límite de Frames por Fragmento de Vídeo (`limites_frames`):**
+  * Permite indicar de forma personalizada el tamaño máximo de cada bloque de fotogramas por fragmento adaptado a cada modelo y resolución (*SD / HD / FHD*). Gracias al sistema de **fallbacks automáticos**, si dejas este campo en blanco, Garty's Architect aplicará de manera inteligente los tramos seguros óptimos en función de la VRAM y la arquitectura del motor sin que tengas que convertirlo en una tarea compleja.
 
 ### 3. Inteligencia Específica del Modelo (Tags, Reglas Arquitecto y Negativo Fijo)
-Aquí es donde dotas de «cerebro propio» a cada modelo gráfico:
-* **Etiquetas de Uso (`tags_uso`):** Palabras clave separadas por comas (ej. `fotorealismo, retratos, cine, piel detallada` o `anime, chibi, ilustración 2D, logos`). El Auto-Arquitecto (Varita Mágica) lee este campo para decidir qué modelo de tu colección es el más adecuado para cada petición del usuario.
-* **Reglas del Arquitecto (`reglas_arquitecto`):**
-  * Instrucciones de ingeniería de prompts exclusivas para este modelo. Cuando este modelo esté seleccionado y uses el Arquitecto o el comando `/img`, este texto se inyectará con prioridad máxima bajo la etiqueta `[ABSOLUTE DIRECTIVE FOR THIS SPECIFIC MODEL]`.
-  * *Ejemplo práctico:* Si tienes un modelo como Anima Base o Pony que exige empezar siempre con `score_9, score_8_up` y usar etiquetas de Gelbooru sin guiones bajos, escríbelo aquí y el LLM obedecerá esa regla únicamente cuando generes con ese modelo.
-* **Prompt Negativo por Defecto (`default_negative`):**
-  * Prioridad Dios. Si escribes un prompt negativo en esta casilla, Garty's Architect ignorará y machacará cualquier prompt negativo que intente sugerir el LLM, inyectando siempre tu negativo verificado. Si lo dejas vacío, el sistema actuará de forma inteligente (vaciando negativos en Flux/Vídeo o aplicando un negativo universal de seguridad en SD 1.5/SDXL).
+Gracias a los prompts modulares integrados, la configuración manual aquí es totalmente opcional:
+* **Etiquetas de Uso (`tags_uso`):** Palabras clave para que el Auto-Arquitecto seleccione el modelo idóneo.
+* **Reglas del Arquitecto (`reglas_arquitecto`):** Instrucciones de ingeniería de prompts exclusivas para el modelo seleccionado.
+* **Prompt Negativo por Defecto (`default_negative`):** Sobrescribe cualquier sugerencia del LLM aplicando un negativo fijo.
 
 ---
 
