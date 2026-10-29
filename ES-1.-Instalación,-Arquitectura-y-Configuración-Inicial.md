@@ -25,6 +25,7 @@ Antes de iniciar Garty's Architect, asegúrate de contar con los siguientes comp
 2. **ComfyUI (Activo):**
    * Compatible tanto con la versión *Standalone Portable* de Windows como con instalaciones manuales.
    * Debe estar ejecutándose y escuchando en su puerto por defecto: `8188` (ej. `http://127.0.0.1:8188`).
+   * *Importante para la comunicación:* Asegúrate de iniciarlo añadiendo el parámetro `--enable-cors-header "*"` en su archivo de lanzamiento (`.bat`) para evitar errores de acceso denegado (403) desde la interfaz web.
 3. **FFmpeg (Recomendado para el Estudio de Audio/Vídeo):**
    * Necesario para que el motor interno de Garty's Architect realice recortes automáticos de muestras vocales (4.5s para MiniMax H3), limpieza de silencios iniciales y fusión de pistas de audio con vídeo.
    * *Nota:* Si ya usas nodos de vídeo en ComfyUI (como `VideoHelperSuite`), es muy probable que ya tengas FFmpeg en las variables de entorno (`PATH`) de tu Windows.
